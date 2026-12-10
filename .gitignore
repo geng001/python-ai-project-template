@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.coverage
+coverage/
+htmlcov/
+cache/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.local.toml
+*.secret.toml
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.codegraph/

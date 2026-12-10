@@ -1,0 +1,27 @@
+[project]
+name = "python-project"
+version = "0.1.0"
+description = "面向 AI 辅助开发的 Python 3.12 项目模板，包含项目指令、Python Skills 和 Ruff、pytest 质量检查。"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "pytest==9.1.1",
+  "ruff==0.17.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = [".agents"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B006"]
